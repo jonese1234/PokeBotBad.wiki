@@ -36,7 +36,11 @@
 
   We use the Center to restore PP, and to set warp points for Dig. Usually the healing aspect is detrimental, because we lose red bar as a result.
 
-**8. What is the world record?**
+**8. Why Nidoran**
+
+   Nidoran♂ is chosen because it is the best early-game Pokémon for completing the game. Early on it learns Horn Attack and Thrash which helps sweep through early fights and later it can learn several TM moves like Bubblebeam, Earthquake, Thunderbolt, Ice Beam, and Horn Drill.
+
+**9. What is the world record?**
 
   * The fastest time in Pokémon Red/Blue is 1 hour 49 minutes in-game time by Exarion.
   * The fastest time in Pokémon Yellow is 1 hour 55 minutes in-game time by GunnerManiac.
