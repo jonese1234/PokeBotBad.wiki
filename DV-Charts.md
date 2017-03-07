@@ -10,7 +10,7 @@ The maximum stats at level 8 are **27** HP, **16** attack, **14** defense, **15*
 
 ### Requirements
 
-#### [Pokémon Red](https://github.com/jonese1234/PokeBotBad/wiki/Nidoran-Stat-Requirements)
+#### [Pokémon Red](https://github.com/jonese1234/PokeBotBad/wiki/Red-Nidoran-Stat-Requirements)
 
 #### [Pokémon Yellow](https://github.com/kylecoburn/PokeBot/blob/master/wiki/yellow/Stats.md)
 
